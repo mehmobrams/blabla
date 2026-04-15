@@ -1,6 +1,8 @@
 # blabla
 
-API REST minimaliste en Express + TypeScript.
+API REST minimaliste en **Express + TypeScript**.
+
+> Projet de test — store en mémoire, aucune persistance.
 
 ## Stack
 
@@ -51,3 +53,13 @@ npm start       # lance le build compilé
 ```
 
 > Le store est en mémoire — les données sont perdues au redémarrage.
+
+## Variables d'environnement
+
+| Variable | Défaut | Description     |
+| -------- | ------ | --------------- |
+| `PORT`   | `3000` | Port du serveur |
+
+## Licence
+
+MIT
